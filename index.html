@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>The Former Player Playbook | Benefits for Former NFL Players &amp; Families</title>
-<meta name="description" content="Every benefit former NFL players and their families have earned, who to call, and exactly what to say. Kept current by former LB Marques Harris.">
+<meta name="description" content="Every benefit former NFL players and their families have earned, who to call, and exactly what to say. Kept current by a former NFL player.">
 <meta name="theme-color" content="#0F3324">
 <link rel="canonical" href="https://retirednfl.com/">
 <meta property="og:type" content="website">
@@ -190,6 +190,28 @@ td.b{min-width:190px}
 @media (max-width:720px){td.who{white-space:normal;overflow-wrap:anywhere}td.b{min-width:0}}
 
 .indep{font-size:13.5px;color:var(--hero-muted);margin-top:-6px}
+/* Photos */
+.photo{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:10px;background:var(--accent-soft)}
+.play .side .photo{margin-bottom:4px}
+.head-photo{max-width:none;grid-template-columns:minmax(0,1fr)}
+.head-photo .photo{max-width:420px}
+@media (max-width:760px){.play .side .photo{aspect-ratio:16/9}}
+/* Site search */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.search{position:relative;display:flex;gap:8px;max-width:640px;margin-top:2px}
+.search input{flex:1;min-width:0;font:inherit;font-size:17px;padding:14px 16px;border-radius:12px;border:2px solid #E2B657;background:#FFFFFF;color:#13201A;min-height:52px}
+.search input::placeholder{color:#55645D}
+.search button{font:inherit;font-weight:700;padding:0 18px;border-radius:12px;border:0;background:#E2B657;color:#0F3324;min-height:52px;cursor:pointer}
+#siteResults{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:20;list-style:none;margin:0;padding:6px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 32px rgba(0,0,0,.25);max-height:70vh;overflow:auto}
+#siteResults li{display:grid;grid-template-columns:auto 1fr;gap:0 10px;padding:10px 12px;border-radius:8px;cursor:pointer}
+#siteResults li b{font-weight:700}
+#siteResults li small{grid-column:2;color:var(--muted);font-size:14px}
+#siteResults li .k{grid-row:span 2;align-self:center;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:2px 6px;border-radius:99px}
+#siteResults li:hover,#siteResults li.on{background:var(--accent-soft)}
+#siteResults li.none{display:block;cursor:default;color:var(--muted)}
+.flash{animation:flash 1.6s ease-out}
+@keyframes flash{0%{box-shadow:inset 0 0 0 3px #E2B657}100%{box-shadow:inset 0 0 0 3px transparent}}
+@media (max-width:520px){.search button{padding:0 14px}}
 
 </style>
 
@@ -201,9 +223,9 @@ td.b{min-width:190px}
     <p class="eyebrow">Resources for Former NFL Players &amp; Families</p>
     <h1>The Former Player <span>Playbook</span></h1>
     <p class="lede">There is money, doctors, surgery, equipment, counseling and education waiting for us. Most of it goes unused because nobody knows who to call. This playbook fixes that: find what you need, see who to call, and say the words below.</p>
+    <form class="search" id="siteSearchForm" role="search" autocomplete="off"><label for="siteSearch" class="vh">Search the playbook</label><input id="siteSearch" type="search" placeholder="What do you need? Try: knee surgery, dental, widow" aria-controls="siteResults" aria-expanded="false" aria-autocomplete="list" enterkeyhint="search"><button type="submit">Search</button><ul id="siteResults" role="listbox" hidden></ul></form>
     <div class="byline">
-      <span>Compiled by <strong>Marques Harris</strong>, LB, Chargers &amp; 49ers</span>
-      <span>Call or text me: <a class="num" href="sms:+13032461424"><strong>303-246-1424</strong></a></span>
+      <span><strong>Former NFL Charger and 49er</strong></span>
       <span>Updated <strong>December 2, 2026</strong></span>
     </div>
     <p class="indep">An independent resource by former players. Not affiliated with or endorsed by the NFL or NFLPA.</p><div class="share"><button type="button" id="shareBtn" class="sharebtn">Text this to a teammate</button><a class="jump" href="#tracker">See every benefit &darr;</a></div>
@@ -224,13 +246,13 @@ td.b{min-width:190px}
       <div class="call"><div class="step">3</div><div class="who">Tina Savage</div><p class="muted">For all medical benefits. Tell her what you're dealing with and your credited seasons.</p><a class="tel" href="tel:+17206249907">720-624-9907</a></div>
       <div class="call"><div class="step">4</div><div class="who">NFL Player Benefits Office</div><p class="muted">Update your address, confirm what you're owed, get your pension estimate. Download the NFL Player Benefits app.</p><a class="tel" href="tel:+18006383186">800-638-3186</a></div>
     </div>
-    <p class="muted" style="margin-top:14px;font-size:14.5px">Personal contacts above come from my own network. If a number changes, text me and I'll update this page.</p>
+    <p class="muted" style="margin-top:14px;font-size:14.5px">The personal contacts above come from a former player's own network.</p>
   </div>
 </section>
 
 <section id="passing">
   <div class="wrap">
-    <div class="head">
+    <div class="head head-photo"><img class="photo" src="https://images.unsplash.com/photo-1478476868527-002ae3f3e159?auto=format&fit=crop&q=60&w=640&h=400" srcset="https://images.unsplash.com/photo-1478476868527-002ae3f3e159?auto=format&fit=crop&q=60&w=420&h=262 420w, https://images.unsplash.com/photo-1478476868527-002ae3f3e159?auto=format&fit=crop&q=60&w=640&h=400 640w, https://images.unsplash.com/photo-1478476868527-002ae3f3e159?auto=format&fit=crop&q=60&w=960&h=600 960w" sizes="(max-width:760px) 100vw, 360px" width="640" height="400" loading="lazy" decoding="async" alt="Two people holding hands">
       <p class="eyebrow">When a player passes away</p>
       <h2>A checklist for the family</h2>
       <p class="muted">We're sorry for your loss. You don't have to do this alone, and you don't have to do it all this week. Work down this list in order. A teammate or friend can make most of these calls with you.</p>
@@ -301,7 +323,7 @@ td.b{min-width:190px}
     </div>
 
     <article class="play" id="doctor">
-      <div class="side"><p class="tag">Need a doctor?</p><h3>Doctors, checkups &amp; therapy</h3><p>Start with the Dedicated Hospital Network if you're vested, under 65 and past your 5 years of NFL insurance. It's free care at top health systems in every NFL city.</p></div>
+      <div class="side"><img class="photo" src="https://images.unsplash.com/photo-1758691462123-8a17ae95d203?auto=format&fit=crop&q=60&w=640&h=400" srcset="https://images.unsplash.com/photo-1758691462123-8a17ae95d203?auto=format&fit=crop&q=60&w=420&h=262 420w, https://images.unsplash.com/photo-1758691462123-8a17ae95d203?auto=format&fit=crop&q=60&w=640&h=400 640w, https://images.unsplash.com/photo-1758691462123-8a17ae95d203?auto=format&fit=crop&q=60&w=960&h=600 960w" sizes="(max-width:760px) 100vw, 260px" width="640" height="400" loading="lazy" decoding="async" alt="Doctor checking a patient&#x27;s blood pressure"><p class="tag">Need a doctor?</p><h3>Doctors, checkups &amp; therapy</h3><p>Start with the Dedicated Hospital Network if you're vested, under 65 and past your 5 years of NFL insurance. It's free care at top health systems in every NFL city.</p></div>
       <div class="rows">
         <div class="row"><div class="what">Dedicated Hospital Network (DHN)</div><div class="contact"><a class="tel" href="tel:+18006354625">800-635-4625</a>prompt 3 (Cigna Concierge)</div><p class="detail"><b>100% preventive care</b> (physicals, labs, prostate and colon screenings, immunizations), plus <b>up to $25,000/year for primary medical care</b> (PT, chiropractic, pain management and injections, fusions, meniscus, ACL and rotator cuff repairs, MRIs, CT and PET scans) and <b>up to $25,000/year for mental health</b> (family, marriage and individual counseling, intensive outpatient, partial hospitalization). Limits reset every September 1 until 65. You must call the Cigna Concierge each time; they verify you and book the appointment. Nothing is covered outside the network. The partner list is on nflplayerbenefits.com under Health.</p><div class="chips"><span class="chip">3+ seasons</span><span class="chip">Under 65</span><span class="chip">After 5-yr insurance ends</span></div></div>
         <div class="row"><div class="what">The Trust: Brain &amp; Body Assessment</div><div class="contact"><a class="tel" href="tel:+18667250063">866-725-0063</a><a href="mailto:info@playerstrust.com">info@playerstrust.com</a></div><p class="detail">Full medical, psychological and neuropsych evaluation at a partner facility, travel covered when needed. Also Exos pain management: up to 16 PT sessions a year, in person or virtual.</p><div class="chips"><span class="chip">2+ seasons</span></div></div>
@@ -317,7 +339,7 @@ td.b{min-width:190px}
     </article>
 
     <article class="play" id="surgery">
-      <div class="side"><p class="tag">Need surgery or equipment?</p><h3>Joints, spine &amp; big medical bills</h3><p>Stack these. The NFL benefit pays first, then grants cover gaps like travel, equipment and recovery.</p></div>
+      <div class="side"><img class="photo" src="https://images.unsplash.com/photo-1649751361457-01d3a696c7e6?auto=format&fit=crop&q=60&w=640&h=400" srcset="https://images.unsplash.com/photo-1649751361457-01d3a696c7e6?auto=format&fit=crop&q=60&w=420&h=262 420w, https://images.unsplash.com/photo-1649751361457-01d3a696c7e6?auto=format&fit=crop&q=60&w=640&h=400 640w, https://images.unsplash.com/photo-1649751361457-01d3a696c7e6?auto=format&fit=crop&q=60&w=960&h=600 960w" sizes="(max-width:760px) 100vw, 260px" width="640" height="400" loading="lazy" decoding="async" alt="Doctor examining a man&#x27;s knee"><p class="tag">Need surgery or equipment?</p><h3>Joints, spine &amp; big medical bills</h3><p>Stack these. The NFL benefit pays first, then grants cover gaps like travel, equipment and recovery.</p></div>
       <div class="rows">
         <div class="row"><div class="what">Joint Replacement benefit</div><div class="contact"><a class="tel" href="tel:+18006354625">800-635-4625</a>prompt 1</div><p class="detail">Up to $5,250 reimbursement for a knee, hip or shoulder replacement or approved resurfacing. One procedure per joint.</p><div class="chips"><span class="chip">3+ seasons</span></div></div>
         <div class="row"><div class="what">Spine Treatment benefit</div><div class="contact"><a class="tel" href="tel:+18006354625">800-635-4625</a></div><p class="detail">Preferred access to top-tier spine specialists through the Former Player Life Improvement Plan. The same plan gives preferred access to top neurological providers.</p><div class="chips"><span class="chip">3+ seasons</span></div></div>
@@ -330,7 +352,7 @@ td.b{min-width:190px}
     </article>
 
     <article class="play" id="equipment">
-      <div class="side"><p class="tag">Need medical equipment at home?</p><h3>Home medical equipment</h3><p>Use your <b>HRA</b> for this, not the Dedicated Hospital Network. The DHN's $25,000 a year only covers services from in-network health systems. Home equipment is paid out of your Health Reimbursement Account.</p></div>
+      <div class="side"><img class="photo" src="https://images.unsplash.com/photo-1764006145420-df3006edf060?auto=format&fit=crop&q=60&w=640&h=400" srcset="https://images.unsplash.com/photo-1764006145420-df3006edf060?auto=format&fit=crop&q=60&w=420&h=262 420w, https://images.unsplash.com/photo-1764006145420-df3006edf060?auto=format&fit=crop&q=60&w=640&h=400 640w, https://images.unsplash.com/photo-1764006145420-df3006edf060?auto=format&fit=crop&q=60&w=960&h=600 960w" sizes="(max-width:760px) 100vw, 260px" width="640" height="400" loading="lazy" decoding="async" alt="Caregiver helping a man in a wheelchair"><p class="tag">Need medical equipment at home?</p><h3>Home medical equipment</h3><p>Use your <b>HRA</b> for this, not the Dedicated Hospital Network. The DHN's $25,000 a year only covers services from in-network health systems. Home equipment is paid out of your Health Reimbursement Account.</p></div>
       <div class="rows">
         <div class="row"><div class="what">Gene Upshaw HRA Customer Service Center</div><div class="contact"><a class="tel" href="tel:+18005017633">800-501-7633</a><a href="mailto:GeneUpshawNFLHRA@Cigna.com">GeneUpshawNFLHRA@Cigna.com</a></div><p class="detail">Call or email before you buy. Confirm the item is eligible, ask what paperwork they need (usually an itemized receipt, and often a doctor's prescription or letter of medical necessity), then submit the claim for reimbursement. The HRA covers you, your spouse and your eligible dependents once your 5 years of NFL insurance end.</p><div class="chips"><span class="chip">3+ seasons</span><span class="chip fam">Spouse &amp; dependents</span></div></div>
         <div class="row"><div class="what">No HRA money left? Grants</div><div class="contact"><a class="tel" href="tel:+18006354625">800-635-4625</a>prompt 4</div><p class="detail">NFL Player Care Foundation grants cover medical equipment (1+ credited season). Gridiron Greats (847-656-5487) helps vested players with medical needs.</p><div class="chips"><span class="chip">1+ season</span></div></div>
@@ -339,7 +361,7 @@ td.b{min-width:190px}
     </article>
 
     <article class="play" id="mind">
-      <div class="side"><p class="tag">Struggling?</p><h3>Mental health, addiction &amp; crisis</h3><p>If you or someone at home is in crisis, call NFL Life Line or 988 now. Both are free, 24/7 and confidential.</p></div>
+      <div class="side"><img class="photo" src="https://images.unsplash.com/photo-1782905294133-3a9c24dd3363?auto=format&fit=crop&q=60&w=640&h=400" srcset="https://images.unsplash.com/photo-1782905294133-3a9c24dd3363?auto=format&fit=crop&q=60&w=420&h=262 420w, https://images.unsplash.com/photo-1782905294133-3a9c24dd3363?auto=format&fit=crop&q=60&w=640&h=400 640w, https://images.unsplash.com/photo-1782905294133-3a9c24dd3363?auto=format&fit=crop&q=60&w=960&h=600 960w" sizes="(max-width:760px) 100vw, 260px" width="640" height="400" loading="lazy" decoding="async" alt="Two men talking in a sunlit room"><p class="tag">Struggling?</p><h3>Mental health, addiction &amp; crisis</h3><p>If you or someone at home is in crisis, call NFL Life Line or 988 now. Both are free, 24/7 and confidential.</p></div>
       <div class="rows">
         <div class="row"><div class="what">NFL Life Line (24/7 crisis)</div><div class="contact"><a class="tel" href="tel:+18005060078">800-506-0078</a>nfllifeline.org</div><p class="detail">Independent, confidential crisis support from trained clinicians, by phone or online chat.</p><div class="chips"><span class="chip">All players</span><span class="chip fam">Family too</span></div></div>
         <div class="row"><div class="what">988 Suicide &amp; Crisis Lifeline</div><div class="contact"><a class="tel" href="tel:988">988</a>or text HOME to 741741</div><p class="detail">National 24/7 crisis line.</p><div class="chips"><span class="chip">Everyone</span></div></div>
@@ -353,7 +375,7 @@ td.b{min-width:190px}
     </article>
 
     <article class="play" id="brain">
-      <div class="side"><p class="tag">Memory or brain concerns?</p><h3>Neuro benefits &amp; dementia care</h3><p>Get evaluated early. The Neurocognitive benefit closes once you start your pension.</p></div>
+      <div class="side"><img class="photo" src="https://images.unsplash.com/photo-1758691462353-36b215702253?auto=format&fit=crop&q=60&w=640&h=400" srcset="https://images.unsplash.com/photo-1758691462353-36b215702253?auto=format&fit=crop&q=60&w=420&h=262 420w, https://images.unsplash.com/photo-1758691462353-36b215702253?auto=format&fit=crop&q=60&w=640&h=400 640w, https://images.unsplash.com/photo-1758691462353-36b215702253?auto=format&fit=crop&q=60&w=960&h=600 960w" sizes="(max-width:760px) 100vw, 260px" width="640" height="400" loading="lazy" decoding="async" alt="Doctor showing a patient brain scans on a tablet"><p class="tag">Memory or brain concerns?</p><h3>Neuro benefits &amp; dementia care</h3><p>Get evaluated early. The Neurocognitive benefit closes once you start your pension.</p></div>
       <div class="rows">
         <div class="row"><div class="what">Neurocognitive Disability Benefit</div><div class="contact"><a class="tel" href="tel:+18006383186">800-638-3186</a>Help: 800-372-2000</div><p class="detail">At least $4,000/month for up to 15 years for mild or moderate cognitive impairment. It doesn't have to be football-related. Vested players can apply until they start their pension.</p><div class="chips"><span class="chip">3+ seasons</span><span class="chip">Before pension</span></div></div>
         <div class="row"><div class="what">The 88 Plan</div><div class="contact"><a class="tel" href="tel:+18006383186">800-638-3186</a></div><p class="detail">For dementia, ALS or Parkinson's: up to $185,000/year for facility care or $165,000/year for home care (2025 levels), plus up to $10,000 burial benefit.</p><div class="chips"><span class="chip">3+ seasons (4+ if pre-1993)</span><span class="chip fam">Helps caregivers</span></div></div>
@@ -363,7 +385,7 @@ td.b{min-width:190px}
     </article>
 
     <article class="play" id="hardship">
-      <div class="side"><p class="tag">Need money now?</p><h3>Grants for bills, housing &amp; meds</h3><p>These are grants, not loans. Apply to more than one.</p></div>
+      <div class="side"><img class="photo" src="https://images.unsplash.com/photo-1758523418820-a492bf647c63?auto=format&fit=crop&q=60&w=640&h=400" srcset="https://images.unsplash.com/photo-1758523418820-a492bf647c63?auto=format&fit=crop&q=60&w=420&h=262 420w, https://images.unsplash.com/photo-1758523418820-a492bf647c63?auto=format&fit=crop&q=60&w=640&h=400 640w, https://images.unsplash.com/photo-1758523418820-a492bf647c63?auto=format&fit=crop&q=60&w=960&h=600 960w" sizes="(max-width:760px) 100vw, 260px" width="640" height="400" loading="lazy" decoding="async" alt="Couple going over bills at the kitchen table"><p class="tag">Need money now?</p><h3>Grants for bills, housing &amp; meds</h3><p>These are grants, not loans. Apply to more than one.</p></div>
       <div class="rows">
         <div class="row"><div class="what">NFL Player Care Foundation grants</div><div class="contact"><a class="tel" href="tel:+18006354625">800-635-4625</a>prompt 4</div><p class="detail">Basic living expenses, housing, prescriptions, medical equipment, nursing care and funeral costs.</p><div class="chips"><span class="chip">1+ season</span></div></div>
         <div class="row"><div class="what">Professional Athletes Foundation (Andre Collins)</div><div class="contact"><a class="tel" href="tel:+18003722000">800-372-2000</a></div><p class="detail">Hardship grants for crises and medical bills, and help finishing an undergraduate degree.</p><div class="chips"><span class="chip">All players</span></div></div>
@@ -373,7 +395,7 @@ td.b{min-width:190px}
     </article>
 
     <article class="play" id="retire">
-      <div class="side"><p class="tag">Your retirement money</p><h3>Pension, annuity &amp; savings</h3><p>Log into the NFL Player Benefits app or call to see every account in your name. Many players have balances they've never checked.</p></div>
+      <div class="side"><img class="photo" src="https://images.unsplash.com/photo-1758691031749-607d43c14f63?auto=format&fit=crop&q=60&w=640&h=400" srcset="https://images.unsplash.com/photo-1758691031749-607d43c14f63?auto=format&fit=crop&q=60&w=420&h=262 420w, https://images.unsplash.com/photo-1758691031749-607d43c14f63?auto=format&fit=crop&q=60&w=640&h=400 640w, https://images.unsplash.com/photo-1758691031749-607d43c14f63?auto=format&fit=crop&q=60&w=960&h=600 960w" sizes="(max-width:760px) 100vw, 260px" width="640" height="400" loading="lazy" decoding="async" alt="Couple reviewing retirement documents at home"><p class="tag">Your retirement money</p><h3>Pension, annuity &amp; savings</h3><p>Log into the NFL Player Benefits app or call to see every account in your name. Many players have balances they've never checked.</p></div>
       <div class="rows">
         <div class="row"><div class="what">Bert Bell / Pete Rozelle Pension</div><div class="contact"><a class="tel" href="tel:+18006383186">800-638-3186</a></div><p class="detail">Monthly for life, normally starting at 55 (earlier is allowed at a reduction, later pays more). The 2020 CBA set $550/month per credited season for seasons before 2012 and raised later seasons by 10%.</p><div class="chips"><span class="chip">3+ seasons</span></div></div>
         <div class="row"><div class="what">Player Annuity Program</div><div class="contact"><a class="tel" href="tel:+18006383186">800-638-3186</a></div><p class="detail">Club-funded account. Part may be available 5 years after you leave football.</p><div class="chips"><span class="chip">3+ seasons</span></div></div>
@@ -385,7 +407,7 @@ td.b{min-width:190px}
     </article>
 
     <article class="play" id="disability">
-      <div class="side"><p class="tag">Can't work?</p><h3>Disability benefits</h3><p>The NFLPA disability team will help you gather records, file and appeal, for free. Book a 30-minute appointment through nflpa.com.</p></div>
+      <div class="side"><img class="photo" src="https://images.unsplash.com/photo-1758524945746-b2c2123a9cb8?auto=format&fit=crop&q=60&w=640&h=400" srcset="https://images.unsplash.com/photo-1758524945746-b2c2123a9cb8?auto=format&fit=crop&q=60&w=420&h=262 420w, https://images.unsplash.com/photo-1758524945746-b2c2123a9cb8?auto=format&fit=crop&q=60&w=640&h=400 640w, https://images.unsplash.com/photo-1758524945746-b2c2123a9cb8?auto=format&fit=crop&q=60&w=960&h=600 960w" sizes="(max-width:760px) 100vw, 260px" width="640" height="400" loading="lazy" decoding="async" alt="Man sitting on a bed, deep in thought"><p class="tag">Can't work?</p><h3>Disability benefits</h3><p>The NFLPA disability team will help you gather records, file and appeal, for free. Book a 30-minute appointment through nflpa.com.</p></div>
       <div class="rows">
         <div class="row"><div class="what">NFLPA Disability filing help</div><div class="contact"><a class="tel" href="tel:+18003722000">800-372-2000</a><a href="mailto:benefits@nflpa.com">benefits@nflpa.com</a></div><p class="detail">Free help with disability and other league benefits: records, applications and appeals. Apply online at nflplayerbenefits.com.</p><div class="chips"><span class="chip">All players</span></div></div>
         <div class="row"><div class="what">NFL Player Benefits online login help</div><div class="contact"><a class="tel" href="tel:+18006383186">800-638-3186</a><a href="mailto:benefits@nflpb.org">benefits@nflpb.org</a></div><p class="detail">See your statements and file online at nflplayerbenefits.com. Locked out? Email or call for login help.</p><div class="chips"><span class="chip">All players</span></div></div>
@@ -397,7 +419,7 @@ td.b{min-width:190px}
     </article>
 
     <article class="play" id="trust">
-      <div class="side"><p class="tag">How to enroll</p><h3>The Trust, step by step</h3><p>The Trust is an earned benefit from the 2011 CBA for every player with 2+ credited seasons. Once enrolled, services cost you nothing.</p></div>
+      <div class="side"><img class="photo" src="https://images.unsplash.com/photo-1641337221253-fdc7237f6b61?auto=format&fit=crop&q=60&w=640&h=400" srcset="https://images.unsplash.com/photo-1641337221253-fdc7237f6b61?auto=format&fit=crop&q=60&w=420&h=262 420w, https://images.unsplash.com/photo-1641337221253-fdc7237f6b61?auto=format&fit=crop&q=60&w=640&h=400 640w, https://images.unsplash.com/photo-1641337221253-fdc7237f6b61?auto=format&fit=crop&q=60&w=960&h=600 960w" sizes="(max-width:760px) 100vw, 260px" width="640" height="400" loading="lazy" decoding="async" alt="Man training with a dumbbell in a gym"><p class="tag">How to enroll</p><h3>The Trust, step by step</h3><p>The Trust is an earned benefit from the 2011 CBA for every player with 2+ credited seasons. Once enrolled, services cost you nothing.</p></div>
       <div class="rows">
         <div class="row"><div class="what">1. Call or enroll online</div><div class="contact"><a class="tel" href="tel:+18667250063">866-725-0063</a>playerstrust.com/enroll</div><p class="detail">Or call Khiya Derricott directly at <a class="num" href="tel:+12027947858">202-794-7858</a>. Have your credited seasons and teams ready.</p><div class="chips"><span class="chip">2+ seasons</span></div></div>
         <div class="row"><div class="what">2. Intake call with your Program Manager</div><div class="contact"><a href="mailto:info@playerstrust.com">info@playerstrust.com</a></div><p class="detail">You're assigned a Program Manager who stays your main contact. Tell them everything you want: health, PT, career, school, business. They send a written recap with next steps.</p></div>
@@ -411,7 +433,7 @@ td.b{min-width:190px}
     </article>
 
     <article class="play" id="school">
-      <div class="side"><p class="tag">Back to school</p><h3>Degrees &amp; certifications</h3><p>The Trust scholarship resets every calendar year. Use it or lose it.</p></div>
+      <div class="side"><img class="photo" src="https://images.unsplash.com/photo-1758611971994-08a8de94d151?auto=format&fit=crop&q=60&w=640&h=400" srcset="https://images.unsplash.com/photo-1758611971994-08a8de94d151?auto=format&fit=crop&q=60&w=420&h=262 420w, https://images.unsplash.com/photo-1758611971994-08a8de94d151?auto=format&fit=crop&q=60&w=640&h=400 640w, https://images.unsplash.com/photo-1758611971994-08a8de94d151?auto=format&fit=crop&q=60&w=960&h=600 960w" sizes="(max-width:760px) 100vw, 260px" width="640" height="400" loading="lazy" decoding="async" alt="Man in glasses writing in a notebook"><p class="tag">Back to school</p><h3>Degrees &amp; certifications</h3><p>The Trust scholarship resets every calendar year. Use it or lose it.</p></div>
       <div class="rows">
         <div class="row"><div class="what">The Trust Scholarship Award</div><div class="contact"><a class="tel" href="tel:+18667250063">866-725-0063</a></div><p class="detail">Up to $20,000 a year for undergraduate or graduate programs and up to $5,000 a year for certifications and vocational training.</p><div class="chips"><span class="chip">2+ seasons</span></div></div>
         <div class="row"><div class="what">NFL Tuition Assistance Plan</div><div class="contact"><a class="tel" href="tel:+18006354625">800-635-4625</a>prompt 1</div><p class="detail">$25,000 to $85,000 total depending on seasons. Expenses must fall within 72 months after the plan year following your last game, so recent retirees should move fast.</p><div class="chips"><span class="chip">2+ seasons</span><span class="chip verify">Time limit</span></div></div>
@@ -420,7 +442,7 @@ td.b{min-width:190px}
     </article>
 
     <article class="play" id="career">
-      <div class="side"><p class="tag">Career &amp; business</p><h3>Jobs, coaching &amp; ownership</h3><p>For players building something after football.</p></div>
+      <div class="side"><img class="photo" src="https://images.unsplash.com/photo-1495603889488-42d1d66e5523?auto=format&fit=crop&q=60&w=640&h=400" srcset="https://images.unsplash.com/photo-1495603889488-42d1d66e5523?auto=format&fit=crop&q=60&w=420&h=262 420w, https://images.unsplash.com/photo-1495603889488-42d1d66e5523?auto=format&fit=crop&q=60&w=640&h=400 640w, https://images.unsplash.com/photo-1495603889488-42d1d66e5523?auto=format&fit=crop&q=60&w=960&h=600 960w" sizes="(max-width:760px) 100vw, 260px" width="640" height="400" loading="lazy" decoding="async" alt="Man in a blue suit"><p class="tag">Career &amp; business</p><h3>Jobs, coaching &amp; ownership</h3><p>For players building something after football.</p></div>
       <div class="rows">
         <div class="row"><div class="what">The Trust career &amp; entrepreneur programs</div><div class="contact"><a class="tel" href="tel:+18667250063">866-725-0063</a></div><p class="detail">ManpowerGroup coaching and job placement, the Entrepreneur Education Program with 1:1 business coaching, and AthLife for sports careers.</p><div class="chips"><span class="chip">2+ seasons</span></div></div>
         <div class="row"><div class="what">NFL Legends Business Network</div><div class="contact"><a href="mailto:NFLlegends@nfl.com">NFLlegends@nfl.com</a></div><p class="detail">Peer network for Legends who own or are starting businesses, with mentorship and NFL partner resources. Also the Legends Media Network.</p><div class="chips"><span class="chip">All players</span></div></div>
@@ -431,7 +453,7 @@ td.b{min-width:190px}
     </article>
 
     <article class="play" id="family">
-      <div class="side"><p class="tag">Wives, partners &amp; kids</p><h3>For the family</h3><p>Wives and partners: save this section. If something happens to him, these are the calls to make, and many of these benefits are yours to use today.</p></div>
+      <div class="side"><img class="photo" src="https://images.unsplash.com/photo-1597524678053-5e6fef52d8a3?auto=format&fit=crop&q=60&w=640&h=400" srcset="https://images.unsplash.com/photo-1597524678053-5e6fef52d8a3?auto=format&fit=crop&q=60&w=420&h=262 420w, https://images.unsplash.com/photo-1597524678053-5e6fef52d8a3?auto=format&fit=crop&q=60&w=640&h=400 640w, https://images.unsplash.com/photo-1597524678053-5e6fef52d8a3?auto=format&fit=crop&q=60&w=960&h=600 960w" sizes="(max-width:760px) 100vw, 260px" width="640" height="400" loading="lazy" decoding="async" alt="Family on a beach, father carrying a child on his shoulders"><p class="tag">Wives, partners &amp; kids</p><h3>For the family</h3><p>Wives and partners: save this section. If something happens to him, these are the calls to make, and many of these benefits are yours to use today.</p></div>
       <div class="rows">
         <div class="row"><div class="what">Counseling for anyone in the home</div><div class="contact"><a class="tel" href="tel:+18664218628">866-421-8628</a>NFL Life Line 800-506-0078</div><p class="detail">Cigna Work/Life gives free counseling, caregiver referrals and financial coaching to anyone living in the player's household. NFL Life Line covers family 24/7.</p><div class="chips"><span class="chip fam">Spouse / partner</span><span class="chip fam">Kids</span></div></div>
         <div class="row"><div class="what">Health costs for spouse &amp; dependents</div><div class="contact"><a class="tel" href="tel:+18005017633">800-501-7633</a></div><p class="detail">The HRA pays eligible medical expenses for the player's spouse and dependents. The first 5 years after a vested player retires, the family also stays on the NFL Player Insurance Plan at no cost (800-635-9671).</p><div class="chips"><span class="chip">3+ seasons</span><span class="chip fam">Spouse &amp; dependents</span></div></div>
@@ -449,7 +471,7 @@ td.b{min-width:190px}
     </article>
 
     <article class="play" id="perks">
-      <div class="side"><p class="tag">Free for all of us</p><h3>Community &amp; perks</h3><p>Activate these today. They take five minutes and connect you to everything else.</p></div>
+      <div class="side"><img class="photo" src="https://images.unsplash.com/photo-1761957353936-bd5182686fcb?auto=format&fit=crop&q=60&w=640&h=400" srcset="https://images.unsplash.com/photo-1761957353936-bd5182686fcb?auto=format&fit=crop&q=60&w=420&h=262 420w, https://images.unsplash.com/photo-1761957353936-bd5182686fcb?auto=format&fit=crop&q=60&w=640&h=400 640w, https://images.unsplash.com/photo-1761957353936-bd5182686fcb?auto=format&fit=crop&q=60&w=960&h=600 960w" sizes="(max-width:760px) 100vw, 260px" width="640" height="400" loading="lazy" decoding="async" alt="Two men laughing together on a couch"><p class="tag">Free for all of us</p><h3>Community &amp; perks</h3><p>Activate these today. They take five minutes and connect you to everything else.</p></div>
       <div class="rows">
         <div class="row"><div class="what">NFLPA Former Player membership</div><div class="contact"><a class="tel" href="tel:+18332367637">833-236-7637</a><a href="mailto:formerplayers@nflpa.com">formerplayers@nflpa.com</a></div><p class="detail">Free lifetime membership, the Former Players app, local chapters and 70+ discounts. Call the Former Players Department line to activate or reactivate it. Log in at nflpa.com.</p><div class="chips"><span class="chip">All players</span></div></div>
         <div class="row"><div class="what">Union Plus</div><div class="contact"><a href="https://unionplus.org" target="_blank" rel="noopener">unionplus.org</a></div><p class="detail">For NFLPA members: hotel and car rental discounts, scholarships, prescription discounts and more.</p><div class="chips"><span class="chip">NFLPA members</span></div></div>
@@ -534,7 +556,7 @@ td.b{min-width:190px}
       <li><a href="https://players.nfl.com/" target="_blank" rel="noopener">NFL Legends Community (players.nfl.com)</a> and its monthly newsletter</li>
       <li><a href="https://mhanational.org/" target="_blank" rel="noopener">Mental Health America</a>, <a href="https://www.samhsa.gov/" target="_blank" rel="noopener">SAMHSA</a>, <a href="https://www.nami.org/" target="_blank" rel="noopener">NAMI</a></li>
       <li><a href="https://wtop.com/nfl/2026/03/jc-tretter-has-been-elected-the-new-executive-director-for-the-nfl-players-association/" target="_blank" rel="noopener">WTOP: JC Tretter elected NFLPA Executive Director</a></li>
-      <li>Marques Harris, <i>Resources from Former NFL Players</i> (earlier version)</li>
+      <li><i>Resources from Former NFL Players</i> (earlier version of this guide)</li>
     </ol>
   </div>
 </section>
@@ -543,14 +565,15 @@ td.b{min-width:190px}
 <footer>
   <div class="wrap" style="display:grid;gap:10px">
     <p class="sign">Don't leave it on the table.</p>
-    <p>We earned these resources. Let's use them to take care of ourselves and each other. With respect and brotherhood, <strong>Marques Harris</strong>. Call or text <a class="num" href="tel:+13032461424">303-246-1424</a>.</p>
+    <p>We earned these resources. Let's use them to take care of ourselves and each other. With respect and brotherhood, a former NFL Charger and 49er.</p>
     <p style="font-size:13.5px">This guide is for information only and isn't legal, medical or financial advice. Plan rules decide eligibility and amounts. Always confirm with the plan office.</p>
+    <p style="font-size:13.5px">Photos from <a href="https://unsplash.com/license" target="_blank" rel="noopener">Unsplash</a>, used under the Unsplash License. People shown are models, not the players described.</p>
     <p style="font-size:13.5px">An independent resource by former players. Not affiliated with or endorsed by the NFL, the NFLPA or any plan or team.</p>
   </div>
 </footer>
 
 <script>
-/* Benefits come live from Marques's Google Sheet. If the sheet can't be reached,
+/* Benefits come live from the Google Sheet. If the sheet can't be reached,
    the built-in copy below is shown so the page never goes blank. */
 const SHEET_CSV = "https://docs.google.com/spreadsheets/d/10GSMurVLfeU3TM9J7evcXd9qWB5zt6Q0YcSaPaX41wg/gviz/tq?tqx=out:csv&headers=1";
 const FALLBACK = [
@@ -740,8 +763,115 @@ if (shareBtn) shareBtn.addEventListener("click", async () => {
   if (navigator.share){ try { await navigator.share({title: document.title, text, url}); } catch(e){} return; }
   location.href = "sms:?&body=" + encodeURIComponent(text + " " + url);
 });
+window.FPP_BENEFITS = () => BENEFITS;
 
 </script>
+<script>
+/* Site search: matches sections (with everyday synonyms) and every benefit, then jumps there. */
+(function(){
+  const SYN = {
+    doctor:["doctor","physician","checkup","check-up","primary care","clinic","physical","exam","hospital","medical","health insurance","insurance","prescription","rx","medicare","heart","screening"],
+    surgery:["surgery","knee","hip","shoulder","joint","spine","back","neck","replacement","operation","orthopedic","ankle","elbow","acl","meniscus","pain"],
+    equipment:["equipment","wheelchair","walker","scooter","cpap","hospital bed","hearing aid","brace","cane","mobility","home"],
+    mind:["mental","depression","anxiety","suicide","crisis","addiction","alcohol","drinking","drugs","sober","rehab","therapy","therapist","counseling","counselor","stress","struggling","ptsd","sleep","anger"],
+    brain:["brain","memory","dementia","alzheimer","alzheimers","cte","concussion","neuro","neurocognitive","headache","headaches","als","parkinson","parkinsons","88 plan","settlement","bap"],
+    hardship:["money","broke","bills","rent","mortgage","grant","grants","housing","utilities","emergency","hardship","help paying","cash","financial help","gridiron greats"],
+    retire:["pension","retirement","retire","401k","401(k)","annuity","savings","capital accumulation","severance","bert bell","rozelle","estimate"],
+    disability:["disability","disabled","cant work","can't work","injury","injured","ssdi","social security","line of duty","total and permanent","t&p"],
+    trust:["trust","the trust","enroll","enrollment","players trust","exos","physical therapy","pt","fitness","gym","ymca","assessment"],
+    school:["school","college","degree","tuition","scholarship","certification","certificate","education","class","classes","university","graduate"],
+    career:["career","job","jobs","work","business","entrepreneur","coaching","coach","resume","network","networking","second acts","owner"],
+    family:["family","wife","wives","spouse","husband","partner","kids","children","child","dental","dentist","vision","glasses","eye","pfrpa","senior care"],
+    passing:["widow","widower","died","death","dies","funeral","burial","survivor","survivors","life insurance","passed","passed away","beneficiary","grief","brain donation"],
+    perks:["perks","discount","discounts","membership","legends","hall of fame","community","union plus","free"],
+    seasons:["seasons","credited seasons","vested","eligibility","eligible","qualify","how many seasons"],
+    start:["start","who to call","phone","contact","contacts","where do i start","first"],
+    tracker:["all benefits","list","every benefit","table"]
+  };
+  const box = document.getElementById("siteSearch"), list = document.getElementById("siteResults");
+  if (!box) return;
 
+  function sections(){
+    const out = [];
+    document.querySelectorAll("article.play[id], section[id]").forEach(el => {
+      if (["finder","sources","plays"].includes(el.id)) return;
+      const h = el.querySelector("h3, h2"); if (!h) return;
+      const tag = el.querySelector(".tag, .eyebrow");
+      out.push({id: el.id, title: h.textContent.trim(), sub: tag ? tag.textContent.trim() : "", text: el.textContent.toLowerCase()});
+    });
+    return out;
+  }
+  let SECTIONS = null;
+  const norm = s => s.toLowerCase().replace(/[’']/g,"'").replace(/[^a-z0-9()&+' ]+/g," ").replace(/\s+/g," ").trim();
+
+  function search(qRaw){
+    const q = norm(qRaw); if (q.length < 2) return [];
+    SECTIONS = SECTIONS || sections();
+    const words = q.split(" ").filter(w => w.length > 1 && !["i","a","the","my","me","for","to","need","help","with","and","of","get","how","do","what","is","can"].includes(w));
+    const res = [];
+    for (const s of SECTIONS){
+      let score = 0;
+      const syn = SYN[s.id] || [];
+      for (const term of syn){ if (q.includes(term)) score += term.includes(" ") ? 8 : 6; }
+      for (const w of words){
+        if (syn.some(t => t.startsWith(w))) score += 3;
+        if (norm(s.title + " " + s.sub).includes(w)) score += 4;
+        else if (s.text.includes(w)) score += 1;
+      }
+      if (score) res.push({type:"section", id:s.id, title:s.title, sub:s.sub, score});
+    }
+    const ben = (window.FPP_BENEFITS ? window.FPP_BENEFITS() : []);
+    for (const b of ben){
+      const hay = norm(b.n + " " + b.c + " " + b.val);
+      let score = 0;
+      for (const w of words){ if (hay.includes(w)) score += norm(b.n).includes(w) ? 3 : 1; }
+      if (words.length && score >= words.length) res.push({type:"benefit", title:b.n, sub:b.val, score: score - 0.5, q: b.n});
+    }
+    res.sort((a,b) => b.score - a.score);
+    const secs = res.filter(r => r.type === "section").slice(0,4), bens = res.filter(r => r.type === "benefit").slice(0,4);
+    return secs.concat(bens);
+  }
+
+  let current = [], active = -1;
+  function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+  function show(){
+    current = search(box.value); active = -1;
+    if (!box.value.trim()){ list.hidden = true; box.setAttribute("aria-expanded","false"); return; }
+    list.innerHTML = current.length
+      ? current.map((r,i)=>`<li role="option" id="sr${i}" data-i="${i}"><span class="k">${r.type==="section"?"Section":"Benefit"}</span><b>${esc(r.title)}</b><small>${esc(r.sub)}</small></li>`).join("")
+      : `<li class="none">No match. Try a word like doctor, knee, dental, pension or widow, or <a href="#tracker">browse every benefit</a>.</li>`;
+    list.hidden = false; box.setAttribute("aria-expanded","true");
+  }
+  function go(r){
+    if (!r) return;
+    list.hidden = true; box.blur();
+    let target;
+    if (r.type === "section"){ target = document.getElementById(r.id); }
+    else {
+      const q = document.getElementById("q"); q.value = r.q; q.dispatchEvent(new Event("input"));
+      target = document.getElementById("tracker");
+    }
+    if (!target) return;
+    target.scrollIntoView({behavior:"smooth", block:"start"});
+    target.classList.remove("flash"); void target.offsetWidth; target.classList.add("flash");
+    history.replaceState(null, "", "#" + target.id);
+  }
+  box.addEventListener("input", show);
+  box.addEventListener("focus", () => { if (box.value.trim()) show(); });
+  box.addEventListener("keydown", e => {
+    if (e.key === "ArrowDown" || e.key === "ArrowUp"){
+      e.preventDefault(); if (!current.length) return;
+      active = (active + (e.key === "ArrowDown" ? 1 : -1) + current.length) % current.length;
+      list.querySelectorAll("li").forEach((li,i)=>li.classList.toggle("on", i===active));
+      box.setAttribute("aria-activedescendant","sr"+active);
+    } else if (e.key === "Enter"){ e.preventDefault(); if (!current.length) show(); go(current[active >= 0 ? active : 0]); }
+    else if (e.key === "Escape"){ list.hidden = true; }
+  });
+  list.addEventListener("click", e => { const li = e.target.closest("li[data-i]"); if (li) go(current[+li.dataset.i]); });
+  document.getElementById("siteSearchForm").addEventListener("submit", e => { e.preventDefault(); if (!current.length) show(); go(current[0]); });
+  document.addEventListener("click", e => { if (!e.target.closest(".search")) list.hidden = true; });
+})();
+
+</script>
 </body>
 </html>
